@@ -1,0 +1,62 @@
+[
+  {
+    "id": "anjing-lab",
+    "label": "Lab",
+    "alt": "Anak anjing labrador hitam duduk di atas papan kayu",
+    "picsumId": 237,
+    "author": "André Spieker",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://unsplash.com/photos/8wTPqxlnKM4"
+  },
+  {
+    "id": "pug",
+    "label": "Pug",
+    "alt": "Anjing pug duduk berselimut kain kotak-kotak di jalan setapak",
+    "picsumId": 1025,
+    "author": "Matthew Wiebe",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://unsplash.com/photos/U5rMrSI7Pn4"
+  },
+  {
+    "id": "singa-betina",
+    "label": "Singa",
+    "alt": "Wajah singa betina menatap kamera dari dekat",
+    "picsumId": 1074,
+    "author": "Samuel Scrimshaw",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://unsplash.com/photos/sseiVD2XsOk"
+  },
+  {
+    "id": "stroberi",
+    "label": "Stroberi",
+    "alt": "Tumpukan stroberi merah segar di dalam wadah",
+    "picsumId": 1080,
+    "author": "veeterzy",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://unsplash.com/photos/OJJIaFZOeX4"
+  },
+  {
+    "id": "kopi",
+    "label": "Kopi",
+    "alt": "Secangkir kopi latte dengan latte art di atas meja kayu",
+    "picsumId": 431,
+    "author": "Carli Jean",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://unsplash.com/photos/UWRqlJcDCXA"
+  },
+  {
+    "id": "walrus",
+    "label": "Walrus",
+    "alt": "Sekelompok walrus berbaring di pasir pantai",
+    "picsumId": 1084,
+    "author": "Jay Ruzesky",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sourceUrl": "https://unsplash.com/photos/h13Y8vyIXNU"
+  }
+]

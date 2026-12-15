@@ -1,0 +1,1500 @@
+{
+  "tensors": {
+    "patch.weight": {
+      "offset": 0,
+      "length": 147456,
+      "shape": [
+        192,
+        3,
+        16,
+        16
+      ]
+    },
+    "patch.bias": {
+      "offset": 147456,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "emb.cls_token": {
+      "offset": 147648,
+      "length": 192,
+      "shape": [
+        1,
+        1,
+        192
+      ]
+    },
+    "emb.position_embeddings": {
+      "offset": 147840,
+      "length": 37824,
+      "shape": [
+        1,
+        197,
+        192
+      ]
+    },
+    "norm.weight": {
+      "offset": 185664,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "norm.bias": {
+      "offset": 185856,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "classifier.weight": {
+      "offset": 186048,
+      "length": 192000,
+      "shape": [
+        1000,
+        192
+      ]
+    },
+    "classifier.bias": {
+      "offset": 378048,
+      "length": 1000,
+      "shape": [
+        1000
+      ]
+    },
+    "L0.ln1.weight": {
+      "offset": 379048,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L0.ln1.bias": {
+      "offset": 379240,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L0.attn.query.weight": {
+      "offset": 379432,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L0.attn.query.bias": {
+      "offset": 416296,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L0.attn.key.weight": {
+      "offset": 416488,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L0.attn.key.bias": {
+      "offset": 453352,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L0.attn.value.weight": {
+      "offset": 453544,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L0.attn.value.bias": {
+      "offset": 490408,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L0.attn.proj.weight": {
+      "offset": 490600,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L0.attn.proj.bias": {
+      "offset": 527464,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L0.ln2.weight": {
+      "offset": 527656,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L0.ln2.bias": {
+      "offset": 527848,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L0.mlp.fc1.weight": {
+      "offset": 528040,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L0.mlp.fc1.bias": {
+      "offset": 675496,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L0.mlp.fc2.weight": {
+      "offset": 676264,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L0.mlp.fc2.bias": {
+      "offset": 823720,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L1.ln1.weight": {
+      "offset": 823912,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L1.ln1.bias": {
+      "offset": 824104,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L1.attn.query.weight": {
+      "offset": 824296,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L1.attn.query.bias": {
+      "offset": 861160,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L1.attn.key.weight": {
+      "offset": 861352,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L1.attn.key.bias": {
+      "offset": 898216,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L1.attn.value.weight": {
+      "offset": 898408,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L1.attn.value.bias": {
+      "offset": 935272,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L1.attn.proj.weight": {
+      "offset": 935464,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L1.attn.proj.bias": {
+      "offset": 972328,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L1.ln2.weight": {
+      "offset": 972520,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L1.ln2.bias": {
+      "offset": 972712,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L1.mlp.fc1.weight": {
+      "offset": 972904,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L1.mlp.fc1.bias": {
+      "offset": 1120360,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L1.mlp.fc2.weight": {
+      "offset": 1121128,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L1.mlp.fc2.bias": {
+      "offset": 1268584,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L2.ln1.weight": {
+      "offset": 1268776,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L2.ln1.bias": {
+      "offset": 1268968,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L2.attn.query.weight": {
+      "offset": 1269160,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L2.attn.query.bias": {
+      "offset": 1306024,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L2.attn.key.weight": {
+      "offset": 1306216,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L2.attn.key.bias": {
+      "offset": 1343080,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L2.attn.value.weight": {
+      "offset": 1343272,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L2.attn.value.bias": {
+      "offset": 1380136,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L2.attn.proj.weight": {
+      "offset": 1380328,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L2.attn.proj.bias": {
+      "offset": 1417192,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L2.ln2.weight": {
+      "offset": 1417384,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L2.ln2.bias": {
+      "offset": 1417576,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L2.mlp.fc1.weight": {
+      "offset": 1417768,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L2.mlp.fc1.bias": {
+      "offset": 1565224,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L2.mlp.fc2.weight": {
+      "offset": 1565992,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L2.mlp.fc2.bias": {
+      "offset": 1713448,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L3.ln1.weight": {
+      "offset": 1713640,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L3.ln1.bias": {
+      "offset": 1713832,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L3.attn.query.weight": {
+      "offset": 1714024,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L3.attn.query.bias": {
+      "offset": 1750888,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L3.attn.key.weight": {
+      "offset": 1751080,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L3.attn.key.bias": {
+      "offset": 1787944,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L3.attn.value.weight": {
+      "offset": 1788136,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L3.attn.value.bias": {
+      "offset": 1825000,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L3.attn.proj.weight": {
+      "offset": 1825192,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L3.attn.proj.bias": {
+      "offset": 1862056,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L3.ln2.weight": {
+      "offset": 1862248,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L3.ln2.bias": {
+      "offset": 1862440,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L3.mlp.fc1.weight": {
+      "offset": 1862632,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L3.mlp.fc1.bias": {
+      "offset": 2010088,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L3.mlp.fc2.weight": {
+      "offset": 2010856,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L3.mlp.fc2.bias": {
+      "offset": 2158312,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L4.ln1.weight": {
+      "offset": 2158504,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L4.ln1.bias": {
+      "offset": 2158696,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L4.attn.query.weight": {
+      "offset": 2158888,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L4.attn.query.bias": {
+      "offset": 2195752,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L4.attn.key.weight": {
+      "offset": 2195944,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L4.attn.key.bias": {
+      "offset": 2232808,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L4.attn.value.weight": {
+      "offset": 2233000,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L4.attn.value.bias": {
+      "offset": 2269864,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L4.attn.proj.weight": {
+      "offset": 2270056,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L4.attn.proj.bias": {
+      "offset": 2306920,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L4.ln2.weight": {
+      "offset": 2307112,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L4.ln2.bias": {
+      "offset": 2307304,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L4.mlp.fc1.weight": {
+      "offset": 2307496,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L4.mlp.fc1.bias": {
+      "offset": 2454952,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L4.mlp.fc2.weight": {
+      "offset": 2455720,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L4.mlp.fc2.bias": {
+      "offset": 2603176,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L5.ln1.weight": {
+      "offset": 2603368,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L5.ln1.bias": {
+      "offset": 2603560,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L5.attn.query.weight": {
+      "offset": 2603752,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L5.attn.query.bias": {
+      "offset": 2640616,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L5.attn.key.weight": {
+      "offset": 2640808,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L5.attn.key.bias": {
+      "offset": 2677672,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L5.attn.value.weight": {
+      "offset": 2677864,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L5.attn.value.bias": {
+      "offset": 2714728,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L5.attn.proj.weight": {
+      "offset": 2714920,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L5.attn.proj.bias": {
+      "offset": 2751784,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L5.ln2.weight": {
+      "offset": 2751976,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L5.ln2.bias": {
+      "offset": 2752168,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L5.mlp.fc1.weight": {
+      "offset": 2752360,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L5.mlp.fc1.bias": {
+      "offset": 2899816,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L5.mlp.fc2.weight": {
+      "offset": 2900584,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L5.mlp.fc2.bias": {
+      "offset": 3048040,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L6.ln1.weight": {
+      "offset": 3048232,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L6.ln1.bias": {
+      "offset": 3048424,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L6.attn.query.weight": {
+      "offset": 3048616,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L6.attn.query.bias": {
+      "offset": 3085480,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L6.attn.key.weight": {
+      "offset": 3085672,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L6.attn.key.bias": {
+      "offset": 3122536,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L6.attn.value.weight": {
+      "offset": 3122728,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L6.attn.value.bias": {
+      "offset": 3159592,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L6.attn.proj.weight": {
+      "offset": 3159784,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L6.attn.proj.bias": {
+      "offset": 3196648,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L6.ln2.weight": {
+      "offset": 3196840,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L6.ln2.bias": {
+      "offset": 3197032,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L6.mlp.fc1.weight": {
+      "offset": 3197224,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L6.mlp.fc1.bias": {
+      "offset": 3344680,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L6.mlp.fc2.weight": {
+      "offset": 3345448,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L6.mlp.fc2.bias": {
+      "offset": 3492904,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L7.ln1.weight": {
+      "offset": 3493096,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L7.ln1.bias": {
+      "offset": 3493288,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L7.attn.query.weight": {
+      "offset": 3493480,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L7.attn.query.bias": {
+      "offset": 3530344,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L7.attn.key.weight": {
+      "offset": 3530536,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L7.attn.key.bias": {
+      "offset": 3567400,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L7.attn.value.weight": {
+      "offset": 3567592,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L7.attn.value.bias": {
+      "offset": 3604456,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L7.attn.proj.weight": {
+      "offset": 3604648,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L7.attn.proj.bias": {
+      "offset": 3641512,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L7.ln2.weight": {
+      "offset": 3641704,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L7.ln2.bias": {
+      "offset": 3641896,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L7.mlp.fc1.weight": {
+      "offset": 3642088,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L7.mlp.fc1.bias": {
+      "offset": 3789544,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L7.mlp.fc2.weight": {
+      "offset": 3790312,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L7.mlp.fc2.bias": {
+      "offset": 3937768,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L8.ln1.weight": {
+      "offset": 3937960,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L8.ln1.bias": {
+      "offset": 3938152,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L8.attn.query.weight": {
+      "offset": 3938344,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L8.attn.query.bias": {
+      "offset": 3975208,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L8.attn.key.weight": {
+      "offset": 3975400,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L8.attn.key.bias": {
+      "offset": 4012264,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L8.attn.value.weight": {
+      "offset": 4012456,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L8.attn.value.bias": {
+      "offset": 4049320,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L8.attn.proj.weight": {
+      "offset": 4049512,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L8.attn.proj.bias": {
+      "offset": 4086376,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L8.ln2.weight": {
+      "offset": 4086568,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L8.ln2.bias": {
+      "offset": 4086760,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L8.mlp.fc1.weight": {
+      "offset": 4086952,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L8.mlp.fc1.bias": {
+      "offset": 4234408,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L8.mlp.fc2.weight": {
+      "offset": 4235176,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L8.mlp.fc2.bias": {
+      "offset": 4382632,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L9.ln1.weight": {
+      "offset": 4382824,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L9.ln1.bias": {
+      "offset": 4383016,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L9.attn.query.weight": {
+      "offset": 4383208,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L9.attn.query.bias": {
+      "offset": 4420072,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L9.attn.key.weight": {
+      "offset": 4420264,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L9.attn.key.bias": {
+      "offset": 4457128,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L9.attn.value.weight": {
+      "offset": 4457320,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L9.attn.value.bias": {
+      "offset": 4494184,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L9.attn.proj.weight": {
+      "offset": 4494376,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L9.attn.proj.bias": {
+      "offset": 4531240,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L9.ln2.weight": {
+      "offset": 4531432,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L9.ln2.bias": {
+      "offset": 4531624,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L9.mlp.fc1.weight": {
+      "offset": 4531816,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L9.mlp.fc1.bias": {
+      "offset": 4679272,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L9.mlp.fc2.weight": {
+      "offset": 4680040,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L9.mlp.fc2.bias": {
+      "offset": 4827496,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L10.ln1.weight": {
+      "offset": 4827688,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L10.ln1.bias": {
+      "offset": 4827880,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L10.attn.query.weight": {
+      "offset": 4828072,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L10.attn.query.bias": {
+      "offset": 4864936,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L10.attn.key.weight": {
+      "offset": 4865128,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L10.attn.key.bias": {
+      "offset": 4901992,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L10.attn.value.weight": {
+      "offset": 4902184,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L10.attn.value.bias": {
+      "offset": 4939048,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L10.attn.proj.weight": {
+      "offset": 4939240,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L10.attn.proj.bias": {
+      "offset": 4976104,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L10.ln2.weight": {
+      "offset": 4976296,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L10.ln2.bias": {
+      "offset": 4976488,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L10.mlp.fc1.weight": {
+      "offset": 4976680,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L10.mlp.fc1.bias": {
+      "offset": 5124136,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L10.mlp.fc2.weight": {
+      "offset": 5124904,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L10.mlp.fc2.bias": {
+      "offset": 5272360,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L11.ln1.weight": {
+      "offset": 5272552,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L11.ln1.bias": {
+      "offset": 5272744,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L11.attn.query.weight": {
+      "offset": 5272936,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L11.attn.query.bias": {
+      "offset": 5309800,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L11.attn.key.weight": {
+      "offset": 5309992,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L11.attn.key.bias": {
+      "offset": 5346856,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L11.attn.value.weight": {
+      "offset": 5347048,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L11.attn.value.bias": {
+      "offset": 5383912,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L11.attn.proj.weight": {
+      "offset": 5384104,
+      "length": 36864,
+      "shape": [
+        192,
+        192
+      ]
+    },
+    "L11.attn.proj.bias": {
+      "offset": 5420968,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L11.ln2.weight": {
+      "offset": 5421160,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L11.ln2.bias": {
+      "offset": 5421352,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    },
+    "L11.mlp.fc1.weight": {
+      "offset": 5421544,
+      "length": 147456,
+      "shape": [
+        768,
+        192
+      ]
+    },
+    "L11.mlp.fc1.bias": {
+      "offset": 5569000,
+      "length": 768,
+      "shape": [
+        768
+      ]
+    },
+    "L11.mlp.fc2.weight": {
+      "offset": 5569768,
+      "length": 147456,
+      "shape": [
+        192,
+        768
+      ]
+    },
+    "L11.mlp.fc2.bias": {
+      "offset": 5717224,
+      "length": 192,
+      "shape": [
+        192
+      ]
+    }
+  },
+  "model": {
+    "name": "WinKawaks/vit-tiny-patch16-224",
+    "architecture": "ViTForImageClassification",
+    "imageSize": 224,
+    "patchSize": 16,
+    "hiddenSize": 192,
+    "layers": 12,
+    "heads": 3,
+    "mlpSize": 768,
+    "classes": 1000,
+    "layerNormEps": 1e-12,
+    "activation": "gelu"
+  },
+  "dtype": "float16",
+  "paramCount": 5717416,
+  "generatedFrom": "https://huggingface.co/WinKawaks/vit-tiny-patch16-224"
+}
